@@ -1,11 +1,12 @@
 {
-  "code": 29,
-  "name": "8.4",
-  "size": 484478,
-  "sha256": "5f5d530cde20c785d11ffe32b2e101e5c35d48ab7ea0f9935c9acdcde5e98eb0",
+  "code": 30,
+  "name": "8.5",
+  "size": 492731,
+  "sha256": "f833687983bae4a6f1a67b87164dcc82e2d3126977cf55a6930b87f5c1dbf484",
   "notes": [
-    "New versions now arrive by themselves",
-    "The Apps page lists every app on your unit",
-    "Set up Ask N-Van and your steering wheel buttons"
+    "New Theme page: 12 ready-made looks, 20 button colours, 12 card colours, or mix your own",
+    "Match my wallpaper, save your own looks, card edges, corners and icon shapes",
+    "Tidier Settings, Layouts and Customise pages with real switches",
+    "Words stay readable on any wallpaper"
   ]
 }
