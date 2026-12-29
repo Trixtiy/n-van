@@ -1,11 +1,11 @@
 {
-  "code": 37,
-  "name": "8.9",
+  "code": 38,
+  "name": "8.9.1",
   "size": 513272,
-  "sha256": "5858df7f956530e02ab18c77bba97d724cbe62fcef2c1f8dbc1f99def4178527",
+  "sha256": "ae283af98c306ce20fe9f40737c41f4a9e1dc96c30b4a6e1e74b354399ca79f8",
   "notes": [
     "Next turns: a live list above the music, whichever map app you use",
-    "Search picks the exact place, so your map and the turn list go to the same spot",
+    "Turns load faster on a weak signal",
     "Optional live traffic with your own free TomTom key"
   ]
 }
