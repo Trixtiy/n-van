@@ -1,11 +1,10 @@
 {
-  "code": 49,
-  "name": "9.4",
+  "code": 50,
+  "name": "9.5",
   "size": 533813,
-  "sha256": "3e893afaaaaf7670a8c2751a02090e5801abec05b29eac5df32293e06c818ec6",
+  "sha256": "47da447035dea01be5b36ea222213869f8bb44c024830655234626e184d1a0c0",
   "notes": [
-    "The next turn is back on the left: one at a time, big, with the lanes under it",
-    "The distance follows the van closely and no longer stands still when you go another way",
-    "With Google Maps, the left side shows its own exact turn"
+    "Finds turns that were missing, such as the right turn at the lights after an expressway exit",
+    "Long road names show in full"
   ]
 }
