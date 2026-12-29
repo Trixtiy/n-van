@@ -1,14 +1,11 @@
 {
-  "code": 36,
-  "name": "8.8.2",
-  "size": 500923,
-  "sha256": "7b92e16f64bc1f4b6601964fa6611081c71aa5d5aa017ca7fb1d0db575baee5f",
+  "code": 37,
+  "name": "8.9",
+  "size": 513272,
+  "sha256": "5858df7f956530e02ab18c77bba97d724cbe62fcef2c1f8dbc1f99def4178527",
   "notes": [
-    "The live map fills the middle of the screen from top to bottom, and opens at the right size when the unit starts",
-    "Text no longer shrinks when the keyboard opens",
-    "New: Stop the pop-out window, on the Live map page",
-    "Layouts, looks and wallpapers now line up across the whole page",
-    "The music card no longer says Google when nothing is playing",
-    "The strip no longer repeats the clock and Wi-Fi sign your unit already shows"
+    "Next turns: a live list above the music, whichever map app you use",
+    "Search picks the exact place, so your map and the turn list go to the same spot",
+    "Optional live traffic with your own free TomTom key"
   ]
 }
