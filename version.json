@@ -1,12 +1,12 @@
 {
-  "code": 30,
-  "name": "8.5",
-  "size": 492731,
-  "sha256": "f833687983bae4a6f1a67b87164dcc82e2d3126977cf55a6930b87f5c1dbf484",
+  "code": 31,
+  "name": "8.6",
+  "size": 496827,
+  "sha256": "96a404b031a5590f8cece5520d5bf4358e6444be1eed20c3754b00913de9f027",
   "notes": [
-    "New Theme page: 12 ready-made looks, 20 button colours, 12 card colours, or mix your own",
-    "Match my wallpaper, save your own looks, card edges, corners and icon shapes",
-    "Tidier Settings, Layouts and Customise pages with real switches",
-    "Words stay readable on any wallpaper"
+    "New: Live map. The real Waze or Google Maps app inside the map card (Settings, Live map)",
+    "The clock and Wi-Fi signs no longer show twice on units with their own top bar",
+    "The plain map is calm navy at night instead of brown",
+    "Fixed: the map sat slightly off its card after closing a page"
   ]
 }
