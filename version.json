@@ -1,10 +1,11 @@
 {
-  "code": 48,
-  "name": "9.3",
+  "code": 49,
+  "name": "9.4",
   "size": 533813,
-  "sha256": "b980bcd7dafee1e0b2afd78c5ee59f84f4054dce9d6bbf57589dcfe1340cf30a",
+  "sha256": "3e893afaaaaf7670a8c2751a02090e5801abec05b29eac5df32293e06c818ec6",
   "notes": [
-    "One navigation at a time: with the live map on, only your map app shows the turns, the distance and the arrival time",
-    "Bigger music, and a slim card for Where to, Home and Work"
+    "The next turn is back on the left: one at a time, big, with the lanes under it",
+    "The distance follows the van closely and no longer stands still when you go another way",
+    "With Google Maps, the left side shows its own exact turn"
   ]
 }
