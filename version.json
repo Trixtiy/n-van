@@ -1,11 +1,11 @@
 {
-  "code": 42,
-  "name": "9.0",
+  "code": 43,
+  "name": "9.0.1",
   "size": 517368,
-  "sha256": "6d0e300088f48d96112f4239b429ad5179e2f4bd2d8510b309a9999415c46340",
+  "sha256": "5ebc115daa353eef9796fc865f98f70a2ec4b96812b2f7b9f3d65aa7b15fecf1",
   "notes": [
     "The map stays put: N-Van\u2019s pages and your other apps open beside it",
-    "Address search tries two services, and offers Try again",
+    "Typing works while the map is showing",
     "Tap the home button on the strip to put an app away"
   ]
 }
