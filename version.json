@@ -1,11 +1,10 @@
 {
-  "code": 39,
-  "name": "8.10",
+  "code": 40,
+  "name": "8.10.1",
   "size": 517368,
-  "sha256": "dfe1667cb21aa67baec6bccf061c10e50f4ce6b7e9c30569a34d9b3f080e831b",
+  "sha256": "19eb36770f20957df9d988e0f3ba1ff7f73bb654c436198a21d2a14a390166e9",
   "notes": [
-    "Lane arrows under the next turn, where the road data has them",
-    "The map card offers the real Waze or Google Maps first, not the web map",
-    "Tells you when it has found a new way"
+    "The turn list stays up when Google Maps says the same turn in other words",
+    "Now reads Google Maps\u2019 pop-out switch correctly"
   ]
 }
