@@ -1,11 +1,11 @@
 {
-  "code": 38,
-  "name": "8.9.1",
-  "size": 513272,
-  "sha256": "ae283af98c306ce20fe9f40737c41f4a9e1dc96c30b4a6e1e74b354399ca79f8",
+  "code": 39,
+  "name": "8.10",
+  "size": 517368,
+  "sha256": "dfe1667cb21aa67baec6bccf061c10e50f4ce6b7e9c30569a34d9b3f080e831b",
   "notes": [
-    "Next turns: a live list above the music, whichever map app you use",
-    "Turns load faster on a weak signal",
-    "Optional live traffic with your own free TomTom key"
+    "Lane arrows under the next turn, where the road data has them",
+    "The map card offers the real Waze or Google Maps first, not the web map",
+    "Tells you when it has found a new way"
   ]
 }
