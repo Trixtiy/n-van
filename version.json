@@ -1,14 +1,14 @@
 {
-  "code": 35,
-  "name": "8.8.1",
+  "code": 36,
+  "name": "8.8.2",
   "size": 500923,
-  "sha256": "51245210d3ec2b98522bbae1fd2a9ecdd6b2daaad45f32f94f9d7ab107120dec",
+  "sha256": "7b92e16f64bc1f4b6601964fa6611081c71aa5d5aa017ca7fb1d0db575baee5f",
   "notes": [
-    "The live map now fills the middle of the screen from top to bottom",
+    "The live map fills the middle of the screen from top to bottom, and opens at the right size when the unit starts",
     "Text no longer shrinks when the keyboard opens",
     "New: Stop the pop-out window, on the Live map page",
+    "Layouts, looks and wallpapers now line up across the whole page",
     "The music card no longer says Google when nothing is playing",
-    "The strip no longer repeats the clock and Wi-Fi sign your unit already shows",
-    "Updates try again by themselves on a weak signal"
+    "The strip no longer repeats the clock and Wi-Fi sign your unit already shows"
   ]
 }
