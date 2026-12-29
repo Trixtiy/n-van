@@ -1,11 +1,11 @@
 {
-  "code": 43,
-  "name": "9.0.1",
-  "size": 517368,
-  "sha256": "5ebc115daa353eef9796fc865f98f70a2ec4b96812b2f7b9f3d65aa7b15fecf1",
+  "code": 45,
+  "name": "9.1",
+  "size": 525560,
+  "sha256": "2107b31107b613087f08fd23fecbc8ac680bdf8c3eb6432012d54cc966954018",
   "notes": [
-    "The map stays put: N-Van\u2019s pages and your other apps open beside it",
-    "Typing works while the map is showing",
-    "Tap the home button on the strip to put an app away"
+    "Full pages, like CarPlay: nothing is squeezed beside the map any more",
+    "Live turns, with the lane to take before each one",
+    "The next turn stays in sight in every page and app"
   ]
 }
