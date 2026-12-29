@@ -1,11 +1,13 @@
 {
-  "code": 33,
-  "name": "8.7.1",
+  "code": 34,
+  "name": "8.8",
   "size": 500923,
-  "sha256": "9641cb3c95d6fdacdcf4aaa937c95391936e4587808b79cdbc64b6534b28de53",
+  "sha256": "191bec994660c6fbf05a61c218e06094f62d0df52db7c6ad44486ce0c4e49bff",
   "notes": [
-    "New CarPlay-style search card: search bar, microphone, Home and Work",
-    "New Destinations page: search, Petrol, Parking, Food, Coffee and your recent searches, opened in your map app",
-    "Fixed: swiping across a card no longer counts as a tap"
+    "The live map now fills the middle of the screen from top to bottom",
+    "Text no longer shrinks when the keyboard opens",
+    "The music card no longer says Google when nothing is playing",
+    "The strip no longer repeats the clock and Wi-Fi sign your unit already shows",
+    "Removed Hide its title bar, which Android 13 does not allow"
   ]
 }
