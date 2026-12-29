@@ -1,13 +1,14 @@
 {
-  "code": 34,
-  "name": "8.8",
+  "code": 35,
+  "name": "8.8.1",
   "size": 500923,
-  "sha256": "191bec994660c6fbf05a61c218e06094f62d0df52db7c6ad44486ce0c4e49bff",
+  "sha256": "51245210d3ec2b98522bbae1fd2a9ecdd6b2daaad45f32f94f9d7ab107120dec",
   "notes": [
     "The live map now fills the middle of the screen from top to bottom",
     "Text no longer shrinks when the keyboard opens",
+    "New: Stop the pop-out window, on the Live map page",
     "The music card no longer says Google when nothing is playing",
     "The strip no longer repeats the clock and Wi-Fi sign your unit already shows",
-    "Removed Hide its title bar, which Android 13 does not allow"
+    "Updates try again by themselves on a weak signal"
   ]
 }
