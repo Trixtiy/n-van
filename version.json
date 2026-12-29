@@ -1,12 +1,11 @@
 {
-  "code": 31,
-  "name": "8.6",
-  "size": 496827,
-  "sha256": "96a404b031a5590f8cece5520d5bf4358e6444be1eed20c3754b00913de9f027",
+  "code": 32,
+  "name": "8.7",
+  "size": 500923,
+  "sha256": "268eee18960a8e0da6dd613b727d963317ef76a1213a56d51d5f2fe70e6c9ca6",
   "notes": [
-    "New: Live map. The real Waze or Google Maps app inside the map card (Settings, Live map)",
-    "The clock and Wi-Fi signs no longer show twice on units with their own top bar",
-    "The plain map is calm navy at night instead of brown",
-    "Fixed: the map sat slightly off its card after closing a page"
+    "New CarPlay-style search card: search bar, microphone, Home and Work",
+    "New Destinations page: search, Petrol, Parking, Food, Coffee and your recent searches, opened in your map app",
+    "Fixed: swiping across a card no longer counts as a tap"
   ]
 }
