@@ -1,10 +1,11 @@
 {
-  "code": 40,
-  "name": "8.10.1",
+  "code": 42,
+  "name": "9.0",
   "size": 517368,
-  "sha256": "19eb36770f20957df9d988e0f3ba1ff7f73bb654c436198a21d2a14a390166e9",
+  "sha256": "6d0e300088f48d96112f4239b429ad5179e2f4bd2d8510b309a9999415c46340",
   "notes": [
-    "The turn list stays up when Google Maps says the same turn in other words",
-    "Now reads Google Maps\u2019 pop-out switch correctly"
+    "The map stays put: N-Van\u2019s pages and your other apps open beside it",
+    "Address search tries two services, and offers Try again",
+    "Tap the home button on the strip to put an app away"
   ]
 }
