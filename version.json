@@ -1,8 +1,8 @@
 {
-  "code": 32,
-  "name": "8.7",
+  "code": 33,
+  "name": "8.7.1",
   "size": 500923,
-  "sha256": "268eee18960a8e0da6dd613b727d963317ef76a1213a56d51d5f2fe70e6c9ca6",
+  "sha256": "9641cb3c95d6fdacdcf4aaa937c95391936e4587808b79cdbc64b6534b28de53",
   "notes": [
     "New CarPlay-style search card: search bar, microphone, Home and Work",
     "New Destinations page: search, Petrol, Parking, Food, Coffee and your recent searches, opened in your map app",
