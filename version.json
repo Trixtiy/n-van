@@ -1,11 +1,11 @@
 {
-  "code": 45,
-  "name": "9.1",
-  "size": 525560,
-  "sha256": "2107b31107b613087f08fd23fecbc8ac680bdf8c3eb6432012d54cc966954018",
+  "code": 46,
+  "name": "9.2",
+  "size": 533813,
+  "sha256": "d8409fe65230c6eb3f984461c9d8abf658a711e9a5c2a95672736a8d86dc5b8c",
   "notes": [
-    "Full pages, like CarPlay: nothing is squeezed beside the map any more",
-    "Live turns, with the lane to take before each one",
-    "The next turn stays in sight in every page and app"
+    "Setup comes to you: each switch that is still off opens by itself, one after another",
+    "N-Van comes back by itself when a switch is on, and carries on after the restart",
+    "The live map then turns itself on"
   ]
 }
