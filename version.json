@@ -1,10 +1,10 @@
 {
-  "code": 61,
-  "name": "10.6",
+  "code": 62,
+  "name": "10.7",
   "size": 616098,
-  "sha256": "ad9df2236ab3cf7fb823a4dad9a23f14070b20675002a3598f862550fc490a61",
+  "sha256": "cd0ffed46b9d7984a2e0614dde71c7de884cb10324b7a0e8b1948153a730912d",
   "notes": [
-    "Parking shows by itself near the end of a trip: HDB free lots, only where 2.0 m fits",
+    "Free parking shows by itself near the end of a trip, only where 2.0 m fits",
     "Malls, condos and private estates are listed too, under Destinations > Parking",
     "Live lots at big malls with your own free LTA key"
   ]
