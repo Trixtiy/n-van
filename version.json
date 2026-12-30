@@ -1,11 +1,9 @@
 {
-  "code": 58,
-  "name": "10.3",
+  "code": 59,
+  "name": "10.4",
   "size": 607846,
-  "sha256": "803d79b26f6064b1f9b49e13bb597d946290c1e47ff841e2ad43192f9400dfcf",
+  "sha256": "85d57dd7462c1703ba49b0b4ca574d0b47f8c061e26e2637c1d15cb0d982eb71",
   "notes": [
-    "Over the limit, only the speed bar lights up red, not the whole screen",
-    "The turn flash stays below the speed bar",
-    "Speed limits are now the normal ones for cars"
+    "The speed bar keeps blinking, faintly, for as long as you are over the limit"
   ]
 }
