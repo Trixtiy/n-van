@@ -1,12 +1,11 @@
 {
-  "code": 64,
-  "name": "10.9",
+  "code": 65,
+  "name": "11.0",
   "size": 624349,
-  "sha256": "ade54f4242278531c17a9cf360ac52bb3f61a83b9075de83c091dfe4be1a0368",
+  "sha256": "da9d00d314969bdc50846c8ad92053b3db030fe9108ae203e63e47322c7530d7",
   "notes": [
-    "Parking shows the price and how many lots are left",
-    "LTA key has its own place in Settings",
-    "A check for the ERP 2.0 OBU in Settings",
-    "If one part goes wrong while you drive, the rest carries on"
+    "Fixed: the map no longer jumps on top of other apps when the keyboard opens",
+    "Fixed: a swipe opens the Apps page fully and no longer sticks halfway",
+    "Fixed: the blue flash, and Waze ending up in the wrong place"
   ]
 }
