@@ -1,11 +1,10 @@
 {
-  "code": 66,
-  "name": "11.1",
-  "size": 624349,
-  "sha256": "cc45dcc3119bcb0cc12e6dc9a46121991dea060798553a16e4d2c923aa941aac",
+  "code": 67,
+  "name": "11.2",
+  "size": 628505,
+  "sha256": "2ade6246ca6480b1ead460a028572895f9aa57cadb5eed078979c4e4ff9bd550",
   "notes": [
-    "Fixed: travel times stay up to date when a jam builds up on your road",
-    "New: says so when another way is at least 5 minutes quicker, and when traffic is not updated",
-    "Fixed: the address for the free TomTom key"
+    "New: speed cameras from the police's own list, shown with the distance on the turn card, with one beep",
+    "Better: distances to a turn are closer to the real ones"
   ]
 }
