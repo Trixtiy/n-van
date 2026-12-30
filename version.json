@@ -1,11 +1,12 @@
 {
-  "code": 62,
-  "name": "10.7",
-  "size": 616098,
-  "sha256": "cd0ffed46b9d7984a2e0614dde71c7de884cb10324b7a0e8b1948153a730912d",
+  "code": 63,
+  "name": "10.8",
+  "size": 620253,
+  "sha256": "2dd46ab22da7d538cdd609e4a44aeb2da2992dbb46041ce717405741f1dcdf44",
   "notes": [
-    "Free parking shows by itself near the end of a trip, only where 2.0 m fits",
-    "Malls, condos and private estates are listed too, under Destinations > Parking",
-    "Live lots at big malls with your own free LTA key"
+    "Parking shows the price and how many lots are left",
+    "LTA key has its own place in Settings",
+    "A location logo for places, and a cleaner Parking page",
+    "If one part goes wrong while you drive, the rest carries on"
   ]
 }
