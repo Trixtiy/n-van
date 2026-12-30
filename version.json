@@ -1,11 +1,11 @@
 {
-  "code": 55,
-  "name": "10.0",
-  "size": 599593,
-  "sha256": "31add576460491d57c525fed5b63ee99a34ca0cd793e1b7cf4323f8fd2b53941",
+  "code": 56,
+  "name": "10.1",
+  "size": 603689,
+  "sha256": "8caf5efd455fbaf13fb7e44f3957a30894305e27007777c509f66905eed36946",
   "notes": [
-    "New look: charcoal cards, bold numbers and song artwork from edge to edge",
-    "Clearer turn card and lane arrows",
-    "Your own colours stay. The old blue look is Midnight, under Theme"
+    "The turn card flashes for a second at 1 km, and again just before the turn",
+    "With another page open, the side strip flashes instead",
+    "Switch it off under Settings, Turn list"
   ]
 }
