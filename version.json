@@ -1,11 +1,11 @@
 {
-  "code": 60,
-  "name": "10.5",
-  "size": 607846,
-  "sha256": "1268b660be209cd0c6386194a3cc1261283458aaa2b6a9c3ea332803b33ff375",
+  "code": 61,
+  "name": "10.6",
+  "size": 616098,
+  "sha256": "ad9df2236ab3cf7fb823a4dad9a23f14070b20675002a3598f862550fc490a61",
   "notes": [
-    "Swipe left and the Apps page follows your finger. Scroll down for more apps, swipe right to go back",
-    "Hold the corner button to talk to N-Van",
-    "A small music player on full pages, and softer cards after sunset"
+    "Parking shows by itself near the end of a trip: HDB free lots, only where 2.0 m fits",
+    "Malls, condos and private estates are listed too, under Destinations > Parking",
+    "Live lots at big malls with your own free LTA key"
   ]
 }
