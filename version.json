@@ -1,11 +1,11 @@
 {
-  "code": 57,
-  "name": "10.2",
+  "code": 58,
+  "name": "10.3",
   "size": 607846,
-  "sha256": "5523c42a6d33b7aa55b5dd2d2db76b5fe34f346dc62f27b5e014f773da1ac318",
+  "sha256": "803d79b26f6064b1f9b49e13bb597d946290c1e47ff841e2ad43192f9400dfcf",
   "notes": [
-    "Live speed and the speed limit on top of the turn card, with a faint red light for a second when you go over",
-    "The distance counts down in steps of 10 m below 1 km",
-    "Set to a van, 70 km/h at most. Change it under Settings, Turn list"
+    "Over the limit, only the speed bar lights up red, not the whole screen",
+    "The turn flash stays below the speed bar",
+    "Speed limits are now the normal ones for cars"
   ]
 }
