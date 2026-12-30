@@ -1,13 +1,10 @@
 {
-  "code": 69,
-  "name": "12.1",
+  "code": 70,
+  "name": "12.2",
   "size": 16279763,
-  "sha256": "fa81922b5de3bb1534ed4497eb1f5587e10a653330e88c6065c269424a848915",
+  "sha256": "8e40bbf6b6a6c08d674b827ba1a4cd163a479ecf391c87f7a08f58dcd0fe9cb9",
   "notes": [
-    "New: parking near the end of a trip on N-Van map. The place's own car park, price and empty lots, and the next one when it is almost full",
-    "New: street parking by the road, how many lots there are and if they are parallel. The list downloads once by itself while parked (26 MB)",
-    "New: lyrics while driving, one line under the song name. Turn it off in Settings",
-    "Fixed: the turn card and map could freeze when you left the route close to the end",
-    "Better: roads drawn at their real width, nothing hides the blue line, less clutter, and darker at night"
+    "Home, Work and search no longer mention or use Waze while N-Van map is on. They use only the places you save in N-Van",
+    "If N-Van already learned where Home or Work is from your drives, it offers it in one tap"
   ]
 }
