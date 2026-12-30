@@ -1,11 +1,11 @@
 {
-  "code": 65,
-  "name": "11.0",
+  "code": 66,
+  "name": "11.1",
   "size": 624349,
-  "sha256": "da9d00d314969bdc50846c8ad92053b3db030fe9108ae203e63e47322c7530d7",
+  "sha256": "cc45dcc3119bcb0cc12e6dc9a46121991dea060798553a16e4d2c923aa941aac",
   "notes": [
-    "Fixed: the map no longer jumps on top of other apps when the keyboard opens",
-    "Fixed: a swipe opens the Apps page fully and no longer sticks halfway",
-    "Fixed: the blue flash, and Waze ending up in the wrong place"
+    "Fixed: travel times stay up to date when a jam builds up on your road",
+    "New: says so when another way is at least 5 minutes quicker, and when traffic is not updated",
+    "Fixed: the address for the free TomTom key"
   ]
 }
