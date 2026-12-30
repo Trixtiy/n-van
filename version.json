@@ -1,10 +1,11 @@
 {
-  "code": 67,
-  "name": "11.2",
-  "size": 628505,
-  "sha256": "2ade6246ca6480b1ead460a028572895f9aa57cadb5eed078979c4e4ff9bd550",
+  "code": 68,
+  "name": "12.0",
+  "size": 16267475,
+  "sha256": "fd9ce5328ae7c4ff8e7355e9f8d0f91b2343915ffeda84b6f691d1b05906e0cd",
   "notes": [
-    "New: speed cameras from the police's own list, shown with the distance on the turn card, with one beep",
-    "Better: distances to a turn are closer to the real ones"
+    "New: N-Van map. Tap the blue arrow or map button on the turn card and pick it. Shows your lanes near a turn, traffic lights, speed cameras and accidents",
+    "New: tap the song cover for the music page, with lyrics when parked and your listening history. Works with QQ Music",
+    "Waze and Google Maps stay as they were, and N-Van goes back to them by itself if its own map cannot run"
   ]
 }
