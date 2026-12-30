@@ -1,11 +1,11 @@
 {
-  "code": 53,
-  "name": "9.8",
-  "size": 570857,
-  "sha256": "f25cc807e281e666c18d5ac007460d90389dbca4f81e5557ae20db669745676d",
+  "code": 54,
+  "name": "9.9",
+  "size": 574953,
+  "sha256": "3d2eb69999f2fbf17f8f5d694cb0b9f35acd6b984181ea516e3ddd10316f733f",
   "notes": [
-    "Learns your usual roads and picks them by itself, with nothing to tap",
-    "Can start the turns for trips you make often (Settings, Turn list)",
-    "Google Sans font and a flatter, cleaner look"
+    "Fits any landscape screen: text, cards and map change size with the screen",
+    "Picks your usual road even when you start from the car park",
+    "Small fixes, including the map jumping when the keyboard closes"
   ]
 }
