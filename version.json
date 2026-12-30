@@ -1,9 +1,11 @@
 {
-  "code": 59,
-  "name": "10.4",
+  "code": 60,
+  "name": "10.5",
   "size": 607846,
-  "sha256": "85d57dd7462c1703ba49b0b4ca574d0b47f8c061e26e2637c1d15cb0d982eb71",
+  "sha256": "1268b660be209cd0c6386194a3cc1261283458aaa2b6a9c3ea332803b33ff375",
   "notes": [
-    "The speed bar keeps blinking, faintly, for as long as you are over the limit"
+    "Swipe left and the Apps page follows your finger. Scroll down for more apps, swipe right to go back",
+    "Hold the corner button to talk to N-Van",
+    "A small music player on full pages, and softer cards after sunset"
   ]
 }
