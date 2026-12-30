@@ -1,11 +1,11 @@
 {
-  "code": 56,
-  "name": "10.1",
-  "size": 603689,
-  "sha256": "8caf5efd455fbaf13fb7e44f3957a30894305e27007777c509f66905eed36946",
+  "code": 57,
+  "name": "10.2",
+  "size": 607846,
+  "sha256": "5523c42a6d33b7aa55b5dd2d2db76b5fe34f346dc62f27b5e014f773da1ac318",
   "notes": [
-    "The turn card flashes for a second at 1 km, and again just before the turn",
-    "With another page open, the side strip flashes instead",
-    "Switch it off under Settings, Turn list"
+    "Live speed and the speed limit on top of the turn card, with a faint red light for a second when you go over",
+    "The distance counts down in steps of 10 m below 1 km",
+    "Set to a van, 70 km/h at most. Change it under Settings, Turn list"
   ]
 }
