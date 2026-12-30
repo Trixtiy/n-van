@@ -1,11 +1,11 @@
 {
-  "code": 52,
-  "name": "9.7",
-  "size": 542066,
-  "sha256": "4c3034fef3b4c820c907637ad66b41697669c5d386e9373a32db2a30fb8d97d3",
+  "code": 53,
+  "name": "9.8",
+  "size": 570857,
+  "sha256": "f25cc807e281e666c18d5ac007460d90389dbca4f81e5557ae20db669745676d",
   "notes": [
-    "Asks which way Waze is going, such as PIE or CTE. One tap and the turns on the left follow the same way",
-    "If you take one of the other ways, the turns switch to it by themselves, even with no internet",
-    "Live traffic no longer changes your road by itself"
+    "Learns your usual roads and picks them by itself, with nothing to tap",
+    "Can start the turns for trips you make often (Settings, Turn list)",
+    "Google Sans font and a flatter, cleaner look"
   ]
 }
