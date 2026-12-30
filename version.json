@@ -1,12 +1,12 @@
 {
-  "code": 63,
-  "name": "10.8",
-  "size": 620253,
-  "sha256": "2dd46ab22da7d538cdd609e4a44aeb2da2992dbb46041ce717405741f1dcdf44",
+  "code": 64,
+  "name": "10.9",
+  "size": 624349,
+  "sha256": "ade54f4242278531c17a9cf360ac52bb3f61a83b9075de83c091dfe4be1a0368",
   "notes": [
     "Parking shows the price and how many lots are left",
     "LTA key has its own place in Settings",
-    "A location logo for places, and a cleaner Parking page",
+    "A check for the ERP 2.0 OBU in Settings",
     "If one part goes wrong while you drive, the rest carries on"
   ]
 }
