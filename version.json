@@ -1,10 +1,10 @@
 {
-  "code": 50,
-  "name": "9.5",
-  "size": 533813,
-  "sha256": "47da447035dea01be5b36ea222213869f8bb44c024830655234626e184d1a0c0",
+  "code": 51,
+  "name": "9.6",
+  "size": 537970,
+  "sha256": "12d1223e59e61f7974fceb10f4275b34cd14033cfc0595d3f650ca18d193b5ef",
   "notes": [
-    "Finds turns that were missing, such as the right turn at the lights after an expressway exit",
-    "Long road names show in full"
+    "Shows the exit number on expressway exits, like Exit 11",
+    "Shows a small arrow for what comes right after, so you leave the exit in the correct lane"
   ]
 }
