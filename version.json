@@ -1,11 +1,13 @@
 {
-  "code": 71,
-  "name": "12.3",
-  "size": 16283918,
-  "sha256": "dd61d27a1c9fb542b438e795149b6b6b320cc778e92ba7c67fc9e1e04588315b",
+  "code": 72,
+  "name": "12.4",
+  "size": 18631049,
+  "sha256": "cd11cf04ce18715ff59f4feb2cca074710cd928a05191de2021f61f685f81200",
   "notes": [
-    "New: URA key box in Settings and on the Parking page",
-    "With your URA key: the real price of roadside and URA car parks for the time you arrive",
-    "With your URA key: empty lots along the road, where URA counts them"
+    "Map: every expressway side, ramp and flyover is drawn separately, with lane lines and PIE / TPE / CTE badges",
+    "Music: shuffle and repeat, new skip buttons, better lyrics search for QQ Music",
+    "Cameras: red light cameras added",
+    "Choose the place itself or its car park entrance",
+    "Smaller parking box, even app icons, Customise back beside Done"
   ]
 }
