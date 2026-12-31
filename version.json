@@ -1,10 +1,14 @@
 {
-  "code": 74,
-  "name": "12.5.1",
-  "size": 17481508,
-  "sha256": "9d4d978698dcc74d7cc2b1769f504628efd07420d6d4208eea36cbeb02b270db",
+  "code": 75,
+  "name": "12.6",
+  "size": 17870871,
+  "sha256": "e938463b64e2abdb5893fa5cdc0d0f5fa7336b304da8a0273e09712e75f2198d",
   "notes": [
-    "Fixed: the car on the map looked like it was skidding in bends",
-    "Fixed: it wandered about when parked or where GPS is weak"
+    "New look: one clean panel, the map edge to edge, and a calmer strip",
+    "Much more on the map: HDB block numbers, malls, condos, schools, hospitals, food centres and petrol stations",
+    "Live weather on the map: sun, clouds, drizzle, rain and thunderstorms",
+    "Pick someone up on the way, and pick-up points at malls",
+    "Google Calendar: your next event, and one tap to go there",
+    "Roads are easier to see in daylight"
   ]
 }
