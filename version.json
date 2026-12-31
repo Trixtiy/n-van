@@ -1,10 +1,11 @@
 {
-  "code": 70,
-  "name": "12.2",
-  "size": 16279763,
-  "sha256": "8e40bbf6b6a6c08d674b827ba1a4cd163a479ecf391c87f7a08f58dcd0fe9cb9",
+  "code": 71,
+  "name": "12.3",
+  "size": 16283918,
+  "sha256": "dd61d27a1c9fb542b438e795149b6b6b320cc778e92ba7c67fc9e1e04588315b",
   "notes": [
-    "Home, Work and search no longer mention or use Waze while N-Van map is on. They use only the places you save in N-Van",
-    "If N-Van already learned where Home or Work is from your drives, it offers it in one tap"
+    "New: URA key box in Settings and on the Parking page",
+    "With your URA key: the real price of roadside and URA car parks for the time you arrive",
+    "With your URA key: empty lots along the road, where URA counts them"
   ]
 }
