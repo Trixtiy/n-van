@@ -1,13 +1,10 @@
 {
-  "code": 73,
-  "name": "12.5",
+  "code": 74,
+  "name": "12.5.1",
   "size": 17481508,
-  "sha256": "d4cdef21715bd2df1679af9ab5924451589cbcc80f0cda76744991595fc28aaf",
+  "sha256": "9d4d978698dcc74d7cc2b1769f504628efd07420d6d4208eea36cbeb02b270db",
   "notes": [
-    "Smoother map: up to 60 pictures a second, and the van is drawn where it is now, not a second ago",
-    "3D buildings with real heights, MRT stations, and a white arrow on the road at your next turn",
-    "Your car on the map: Wayne, Eric or Shane, with brake lights (Settings > Car on the map)",
-    "The name of the road you are on, under the car",
-    "Cleaner exits, forks and day view"
+    "Fixed: the car on the map looked like it was skidding in bends",
+    "Fixed: it wandered about when parked or where GPS is weak"
   ]
 }
