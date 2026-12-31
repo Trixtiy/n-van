@@ -1,13 +1,13 @@
 {
-  "code": 72,
-  "name": "12.4",
-  "size": 18631049,
-  "sha256": "cd11cf04ce18715ff59f4feb2cca074710cd928a05191de2021f61f685f81200",
+  "code": 73,
+  "name": "12.5",
+  "size": 17481508,
+  "sha256": "d4cdef21715bd2df1679af9ab5924451589cbcc80f0cda76744991595fc28aaf",
   "notes": [
-    "Map: every expressway side, ramp and flyover is drawn separately, with lane lines and PIE / TPE / CTE badges",
-    "Music: shuffle and repeat, new skip buttons, better lyrics search for QQ Music",
-    "Cameras: red light cameras added",
-    "Choose the place itself or its car park entrance",
-    "Smaller parking box, even app icons, Customise back beside Done"
+    "Smoother map: up to 60 pictures a second, and the van is drawn where it is now, not a second ago",
+    "3D buildings with real heights, MRT stations, and a white arrow on the road at your next turn",
+    "Your car on the map: Wayne, Eric or Shane, with brake lights (Settings > Car on the map)",
+    "The name of the road you are on, under the car",
+    "Cleaner exits, forks and day view"
   ]
 }
