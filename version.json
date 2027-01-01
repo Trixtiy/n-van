@@ -1,11 +1,10 @@
 {
-  "code": 78,
-  "name": "12.8",
-  "size": 19054740,
-  "sha256": "60c6a9356a19c6da0de744a45013800713f316df7db228abb2a0f4bc5850f14a",
+  "code": 79,
+  "name": "12.9",
+  "size": 19067092,
+  "sha256": "ee190161baa515afdc1463a20edf5eb84e816424826ed44671d31a767f8028f6",
   "notes": [
-    "New: live traffic on the map. Yellow is slow, red is heavy, dark red is hardly moving. Needs your TomTom key",
-    "Your own route changes colour where the jam is",
-    "Switch in Settings, Traffic on the map"
+    "The map zooms in closer at turns that are easy to miss, and stays close until you have turned",
+    "Less sideways sliding when turning or changing lanes"
   ]
 }
