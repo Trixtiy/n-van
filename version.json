@@ -1,14 +1,14 @@
 {
-  "code": 75,
-  "name": "12.6",
-  "size": 17870871,
-  "sha256": "e938463b64e2abdb5893fa5cdc0d0f5fa7336b304da8a0273e09712e75f2198d",
+  "code": 76,
+  "name": "12.7",
+  "size": 19050584,
+  "sha256": "c40070063b35bd485f1e9e7476913ef0dbdbc7c8f00a84862fd40e5d08b5fe87",
   "notes": [
-    "New look: one clean panel, the map edge to edge, and a calmer strip",
-    "Much more on the map: HDB block numbers, malls, condos, schools, hospitals, food centres and petrol stations",
-    "Live weather on the map: sun, clouds, drizzle, rain and thunderstorms",
-    "Pick someone up on the way, and pick-up points at malls",
-    "Google Calendar: your next event, and one tap to go there",
-    "Roads are easier to see in daylight"
+    "New look: bigger album cover, plain controls, no boxes or pills",
+    "Full map detail comes back by itself, and buildings and names always stay. Choose in Settings, Map detail",
+    "The van drifts less when parked or when GPS is weak",
+    "Speed camera warnings follow the road you are on",
+    "Block and building names updated to December 2026",
+    "Settings in clear groups"
   ]
 }
