@@ -1,10 +1,12 @@
 {
-  "code": 79,
-  "name": "12.9",
+  "code": 80,
+  "name": "13.0",
   "size": 19067092,
-  "sha256": "ee190161baa515afdc1463a20edf5eb84e816424826ed44671d31a767f8028f6",
+  "sha256": "1b2bf6f144b809b68722e9d8a38249530dcf9a2d6429fd57bacc67928b734065",
   "notes": [
-    "The map zooms in closer at turns that are easy to miss, and stays close until you have turned",
-    "Less sideways sliding when turning or changing lanes"
+    "Learns your usual road from one drive, and goes that way next time",
+    "Leave its route for a road you have driven before and it goes along with you",
+    "Your usual road now has live traffic too",
+    "Settings, Your usual roads shows how many drives it remembers"
   ]
 }
