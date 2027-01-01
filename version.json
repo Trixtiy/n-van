@@ -1,14 +1,9 @@
 {
-  "code": 76,
-  "name": "12.7",
+  "code": 77,
+  "name": "12.7.1",
   "size": 19050584,
-  "sha256": "c40070063b35bd485f1e9e7476913ef0dbdbc7c8f00a84862fd40e5d08b5fe87",
+  "sha256": "1244c63ba2e5e67cd2a134b17c12020e01af1ecd0c6914659654fbb0e69a0c1b",
   "notes": [
-    "New look: bigger album cover, plain controls, no boxes or pills",
-    "Full map detail comes back by itself, and buildings and names always stay. Choose in Settings, Map detail",
-    "The van drifts less when parked or when GPS is weak",
-    "Speed camera warnings follow the road you are on",
-    "Block and building names updated to December 2026",
-    "Settings in clear groups"
+    "Fixed: small boxes over the map when it is cloudy. Cloud shadows are smooth now"
   ]
 }
