@@ -1,13 +1,13 @@
 {
-  "code": 88,
-  "name": "13.8",
+  "code": 89,
+  "name": "13.9",
   "size": 20353297,
-  "sha256": "a82d8cae45f59bfbe9377aaca79396bf8a98f6e67c0332ef36f85447f2be3c6f",
+  "sha256": "1152aec515a38d153f46392ee2a089299dbda88ef28df605505b83139bf91786",
   "notes": [
-    "Petrol, food and coffee: real road distance and driving time, quickest first",
-    "Speed limits from TomTom where the map has none",
-    "The wide music card on low, wide screens too",
-    "Calmer traffic lines, so your route stands out",
-    "The next turn is shown once, not twice"
+    "The number plate on your car is no longer covered by the road name",
+    "A line on the turn card gets shorter as the turn comes closer",
+    "Cleaner map with fewer repeated road names",
+    "The petrol list tells you when a price goes up or down",
+    "Caltex Premium price added"
   ]
 }
