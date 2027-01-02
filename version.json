@@ -1,9 +1,9 @@
 {
-  "code": 81,
-  "name": "13.1",
+  "code": 82,
+  "name": "13.2",
   "size": 19067092,
-  "sha256": "cddd3717d40b8209275681522bce9b7e423f98bea32121dd50c9e3fab22c150e",
+  "sha256": "2da379dfc91a6b695ac73c4cb845599ead39179bc1503048baaa7f0de2cfa7bd",
   "notes": [
-    "The app is now called KAI. Everything else stays as it was"
+    "Looks for updates at the new GitHub address"
   ]
 }
