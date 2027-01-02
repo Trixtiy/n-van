@@ -1,9 +1,11 @@
 {
-  "code": 82,
-  "name": "13.2",
-  "size": 19067092,
-  "sha256": "2da379dfc91a6b695ac73c4cb845599ead39179bc1503048baaa7f0de2cfa7bd",
+  "code": 83,
+  "name": "13.3",
+  "size": 19071188,
+  "sha256": "79e3f6ae40c1e9a376894c9f4c5aa5e72c3ee3abe52a4f8bea688844cd442f02",
   "notes": [
-    "Looks for updates at the new GitHub address"
+    "Tap the picture or song name to open your music app",
+    "Lyrics has its own button on the music card",
+    "Fixed: Change on the music page now opens the list of music apps"
   ]
 }
