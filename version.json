@@ -1,12 +1,14 @@
 {
-  "code": 86,
-  "name": "13.6",
-  "size": 19083476,
-  "sha256": "0a8bdef5520f579cccd91ae5aa7c924d27a7d636e41ab63636ec7def32a3b4bc",
+  "code": 87,
+  "name": "13.7",
+  "size": 20349201,
+  "sha256": "812237ef238b75872540e17f7affa9563f9717027f4cca975c071bbc52a5c3a3",
   "notes": [
-    "Add your own places with your own names, like Wayne work",
-    "Messages from KAI are now large and readable",
-    "A KAI button over other apps, for screens without a home button",
-    "Bigger and brighter small text"
+    "New cars on the map, much more realistic, with your plates",
+    "The map follows your finger better on slower units",
+    "Petrol prices at each station: 92, 95, 98, Premium or Diesel",
+    "No more U-turns where the road does not allow one",
+    "Streets with traffic lights no longer show fake traffic",
+    "New wallpaper: Race night"
   ]
 }
