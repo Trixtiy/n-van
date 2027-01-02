@@ -1,12 +1,9 @@
 {
-  "code": 80,
-  "name": "13.0",
+  "code": 81,
+  "name": "13.1",
   "size": 19067092,
-  "sha256": "1b2bf6f144b809b68722e9d8a38249530dcf9a2d6429fd57bacc67928b734065",
+  "sha256": "cddd3717d40b8209275681522bce9b7e423f98bea32121dd50c9e3fab22c150e",
   "notes": [
-    "Learns your usual road from one drive, and goes that way next time",
-    "Leave its route for a road you have driven before and it goes along with you",
-    "Your usual road now has live traffic too",
-    "Settings, Your usual roads shows how many drives it remembers"
+    "The app is now called KAI. Everything else stays as it was"
   ]
 }
