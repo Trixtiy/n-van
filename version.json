@@ -1,13 +1,13 @@
 {
-  "code": 89,
-  "name": "13.9",
+  "code": 90,
+  "name": "14.0",
   "size": 20353297,
-  "sha256": "1152aec515a38d153f46392ee2a089299dbda88ef28df605505b83139bf91786",
+  "sha256": "53db3c90d565d954af191a4dace71029ec4106919cb5470432640164a5d4b101",
   "notes": [
-    "The number plate on your car is no longer covered by the road name",
-    "A line on the turn card gets shorter as the turn comes closer",
-    "Cleaner map with fewer repeated road names",
-    "The petrol list tells you when a price goes up or down",
-    "Caltex Premium price added"
+    "Roads under crossings no longer stop halfway, and roads join and change width smoothly",
+    "Small streets are easier to see, with lower buildings and fewer block numbers",
+    "PIE, TPE and other expressways show in green signs on the turn card",
+    "New installs open straight on KAI's own map. Your own map choice stays the same",
+    "Say \u201copen maps\u201d to see KAI's map"
   ]
 }
