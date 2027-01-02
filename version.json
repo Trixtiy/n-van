@@ -1,11 +1,13 @@
 {
-  "code": 83,
-  "name": "13.3",
-  "size": 19071188,
-  "sha256": "79e3f6ae40c1e9a376894c9f4c5aa5e72c3ee3abe52a4f8bea688844cd442f02",
+  "code": 84,
+  "name": "13.4",
+  "size": 19075284,
+  "sha256": "6bc286a7ddf55215fd01cc1b483c7342f652b50cb51a9e33f597ad4c21bb9e1f",
   "notes": [
-    "Tap the picture or song name to open your music app",
-    "Lyrics has its own button on the music card",
-    "Fixed: Change on the music page now opens the list of music apps"
+    "Music card with the wide cover, and the words of the song under its name",
+    "The card follows the music app that is playing",
+    "Petrol, parking, food and coffee show the nearest to you; search stays in Singapore",
+    "Rain is only shown when it is measured where you are going",
+    "The TomTom key page says clearly whether the key was saved, and why not"
   ]
 }
