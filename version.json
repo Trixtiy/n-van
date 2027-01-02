@@ -1,14 +1,13 @@
 {
-  "code": 87,
-  "name": "13.7",
-  "size": 20349201,
-  "sha256": "812237ef238b75872540e17f7affa9563f9717027f4cca975c071bbc52a5c3a3",
+  "code": 88,
+  "name": "13.8",
+  "size": 20353297,
+  "sha256": "a82d8cae45f59bfbe9377aaca79396bf8a98f6e67c0332ef36f85447f2be3c6f",
   "notes": [
-    "New cars on the map, much more realistic, with your plates",
-    "The map follows your finger better on slower units",
-    "Petrol prices at each station: 92, 95, 98, Premium or Diesel",
-    "No more U-turns where the road does not allow one",
-    "Streets with traffic lights no longer show fake traffic",
-    "New wallpaper: Race night"
+    "Petrol, food and coffee: real road distance and driving time, quickest first",
+    "Speed limits from TomTom where the map has none",
+    "The wide music card on low, wide screens too",
+    "Calmer traffic lines, so your route stands out",
+    "The next turn is shown once, not twice"
   ]
 }
