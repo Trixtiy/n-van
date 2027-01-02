@@ -1,11 +1,12 @@
 {
-  "code": 85,
-  "name": "13.5",
-  "size": 19075284,
-  "sha256": "20364aba1e7ed37e0ca254fd89b05bd195c2cfc12f8dc4aecac3b52e4764371e",
+  "code": 86,
+  "name": "13.6",
+  "size": 19083476,
+  "sha256": "0a8bdef5520f579cccd91ae5aa7c924d27a7d636e41ab63636ec7def32a3b4bc",
   "notes": [
-    "A cleaner look: matching cards, Settings in two columns, clearer traffic lines",
-    "The next turn stands in the title bar and no longer covers the page",
-    "Temperature from the nearest NEA thermometer"
+    "Add your own places with your own names, like Wayne work",
+    "Messages from KAI are now large and readable",
+    "A KAI button over other apps, for screens without a home button",
+    "Bigger and brighter small text"
   ]
 }

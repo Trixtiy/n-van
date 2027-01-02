@@ -2,7 +2,7 @@
 
 A home screen app for Android car units.
 
-[Download KAI](https://github.com/Waynekohh/n-van/raw/main/N-Van.apk) (version 13.5)
+[Download KAI](https://github.com/Waynekohh/n-van/raw/main/N-Van.apk) (version 13.6)
 
 Installed copies check `version.json` here for updates.
 
