@@ -1,13 +1,11 @@
 {
-  "code": 84,
-  "name": "13.4",
+  "code": 85,
+  "name": "13.5",
   "size": 19075284,
-  "sha256": "6bc286a7ddf55215fd01cc1b483c7342f652b50cb51a9e33f597ad4c21bb9e1f",
+  "sha256": "20364aba1e7ed37e0ca254fd89b05bd195c2cfc12f8dc4aecac3b52e4764371e",
   "notes": [
-    "Music card with the wide cover, and the words of the song under its name",
-    "The card follows the music app that is playing",
-    "Petrol, parking, food and coffee show the nearest to you; search stays in Singapore",
-    "Rain is only shown when it is measured where you are going",
-    "The TomTom key page says clearly whether the key was saved, and why not"
+    "A cleaner look: matching cards, Settings in two columns, clearer traffic lines",
+    "The next turn stands in the title bar and no longer covers the page",
+    "Temperature from the nearest NEA thermometer"
   ]
 }
